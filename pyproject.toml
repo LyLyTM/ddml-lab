@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ddml-lab"
+version = "0.1.0"
+description = "Exact finite-population laboratory for deep debiased ML DDML-U3/JLOO (arXiv:2612.28545)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ddml_lab"]
